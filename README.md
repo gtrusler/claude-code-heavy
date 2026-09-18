@@ -15,7 +15,7 @@ Claude Code Heavy gives Claude full control to orchestrate parallel research:
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/claude-code-heavy
+git clone https://github.com/gtrusler/claude-code-heavy
 cd claude-code-heavy
 
 # Make script executable
